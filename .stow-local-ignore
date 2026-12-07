@@ -1,30 +1,6 @@
-# Files to be ignored by gnu 'stow'
-# Comments and blank lines are allowed.
-# See 'info stow' section "4 Ignore Lists" for more information
-
-RCS
-.+,v
-.DS_Store
-
-CVS
-\.\#.+       # CVS conflict files / emacs lock files
-\.cvsignore
-
-\.svn
-_darcs
-\.hg
-\.macos
-
 \.git
-\.gitmodules
-
-.+~          # emacs backup files
-\#.*\#       # emacs autosave files
-
-^/README.*
-^/LICENSE.*
-^/COPYING
-^/.editorconfig
-
-/extra       # additional installation files not needed to copy
-/Makefile    # utility tool
+\.DS_Store
+^/\.gitignore
+^/\.editorconfig
+^/README\.md
+^/Makefile

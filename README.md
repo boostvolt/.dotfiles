@@ -2,15 +2,21 @@
 
 Personal macOS dotfiles managed with [GNU Stow](https://www.gnu.org/software/stow/).
 
-
 ## Setup
 
 Install the configured tools:
 
 ```sh
-brew install stow gh starship \
-  zsh-autosuggestions zsh-syntax-highlighting
-brew install --cask ghostty
+brew install stow gh fish
+```
+
+Also install [Rex](https://www.superlogical.com/rex).
+
+Set Fish as the default shell:
+
+```sh
+echo /opt/homebrew/bin/fish | sudo tee -a /etc/shells
+chsh -s /opt/homebrew/bin/fish
 ```
 
 Authenticate GitHub CLI and select SSH without uploading a new key:
@@ -26,7 +32,7 @@ git clone git@github.com:boostvolt/.dotfiles.git ~/.dotfiles
 cd ~/.dotfiles
 make dry-run
 make install
-exec zsh
+exec fish
 ```
 
 ## Commands
@@ -34,5 +40,5 @@ exec zsh
 ```sh
 make install  # Install or refresh symlinks
 make dry-run  # Preview changes
-make check    # Validate Zsh syntax
+make check    # Validate Fish syntax
 ```

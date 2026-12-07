@@ -3,11 +3,6 @@
 	signingkey = ~/.ssh/id_github
 
 [core]
-	excludesFile = ~/.gitignore
-	# Case-sensitive filenames
-	ignorecase = false
-	# Keep macOS Unicode form
-	precomposeunicode = false
 	# Speed up git status
 	untrackedCache = true
 
@@ -46,7 +41,7 @@
 
 [help]
 	# Auto-correct typos
-	autocorrect = 1
+	autocorrect = immediate
 
 [credential]
 	helper = osxkeychain

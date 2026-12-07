@@ -1,8 +1,0 @@
-# Detailed directory listing
-alias ll='ls -la'
-
-# Useful parent cd aliases
-alias ..='cd ..'
-alias ...='cd ../../'
-alias ....='cd ../../../'
-alias .....='cd ../../../../'

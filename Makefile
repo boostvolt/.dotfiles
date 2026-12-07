@@ -7,4 +7,4 @@ dry-run: check
 	stow --simulate --verbose --restow --target="$(HOME)" .
 
 check:
-	zsh -n .zprofile .zshrc .config/zsh/config.d/*.sh
+	for f in .config/fish/config.fish .config/fish/functions/*.fish; do fish --no-execute "$$f" || exit 1; done
